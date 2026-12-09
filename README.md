@@ -67,3 +67,7 @@ pycaret-automl-ml-tasks/
 ## ▶️ Running the notebooks
 
 Open any notebook in Google Colab and run all cells. PyCaret installs in the first cell, and the datasets load from PyCaret's built-in examples. The Gradio notebooks print a public link to try the app.
+
+---
+
+🔗 **See also:** [autogluon-automl-tutorials](https://github.com/rutuja-patil24/autogluon-automl-tutorials): AutoGluon across tabular, text, image, multimodal and time-series tasks
