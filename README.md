@@ -67,7 +67,3 @@ pycaret-automl-ml-tasks/
 ## ▶️ Running the notebooks
 
 Open any notebook in Google Colab and run all cells. PyCaret installs in the first cell, and the datasets load from PyCaret's built-in examples. The Gradio notebooks print a public link to try the app.
-
-<div align="center">
-<sub>Built as part of CMPE 255 (Data Mining) · MS Software Engineering · San José State University</sub>
-</div>
